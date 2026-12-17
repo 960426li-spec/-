@@ -15,9 +15,12 @@ app = Flask(__name__)
 app.config["JSON_AS_ASCII"] = False
 
 
-def get_crafts():
+def get_crafts(featured_only=False):
     with CRAFTS_PATH.open(encoding="utf-8") as f:
-        return json.load(f)
+        crafts = json.load(f)
+    if not isinstance(crafts, list):
+        raise ValueError("data/crafts.json must contain a list of craft records")
+    return [craft for craft in crafts if craft.get("featured")] if featured_only else crafts
 
 
 def get_db():
@@ -56,7 +59,7 @@ init_db()
 
 @app.get("/")
 def home():
-    return render_template("index.html", crafts=get_crafts())
+    return render_template("index.html", crafts=get_crafts(featured_only=True))
 
 
 @app.get("/lab")
@@ -75,6 +78,26 @@ def craft_detail(craft_id):
     if not craft:
         abort(404)
     return render_template("craft.html", craft=craft)
+
+
+@app.get("/api/crafts")
+def list_crafts():
+    """Return the full craft catalogue with optional city, tag, and text filters."""
+    crafts = get_crafts()
+    city = request.args.get("city", "").strip()
+    tag = request.args.get("tag", "").strip()
+    query = request.args.get("q", "").strip().casefold()
+    if city:
+        crafts = [craft for craft in crafts if craft.get("city") == city]
+    if tag:
+        crafts = [craft for craft in crafts if tag in craft.get("tags", [])]
+    if query:
+        crafts = [craft for craft in crafts if query in " ".join((
+            craft.get("name", ""), craft.get("maker", ""), craft.get("craft", ""),
+            craft.get("story", ""), craft.get("representativeWork", ""),
+            craft.get("area", ""), craft.get("city", ""),
+        )).casefold()]
+    return jsonify(count=len(crafts), crafts=crafts)
 
 
 @app.post("/api/booking")
