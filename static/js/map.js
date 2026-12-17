@@ -4,8 +4,8 @@
   const map=L.map('craft-map',{scrollWheelZoom:false}).setView([23.7,120.8],7);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   const select=document.getElementById('city-filter');
-  [...new Set(crafts.map(c=>c.city).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant')).forEach(city=>select.add(new Option(city,city)));
-  const storedCity=localStorage.getItem('craft-map-city');if(storedCity&&[...select.options].some(option=>option.value===storedCity))select.value=storedCity;
+  const allowedCities=new Set([...select.options].map(option=>option.value));
+  const storedCity=localStorage.getItem('craft-map-city');if(storedCity&&allowedCities.has(storedCity))select.value=storedCity;else if(storedCity)localStorage.removeItem('craft-map-city');
   const icon=L.icon({iconUrl:"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='46' viewBox='0 0 36 46'%3E%3Cpath fill='%23C46D5E' stroke='white' stroke-width='2' d='M18 1C8.6 1 1 8.4 1 17.6 1 30 18 45 18 45s17-15 17-27.4C35 8.4 27.4 1 18 1z'/%3E%3Ccircle cx='18' cy='17' r='6' fill='white'/%3E%3C/svg%3E",iconSize:[36,46],iconAnchor:[18,44],popupAnchor:[0,-42]});
   const markerLayer=L.layerGroup().addTo(map),routeLayer=L.layerGroup().addTo(map),markerById=new Map();
   const drawer=document.getElementById('walk-drawer'),backdrop=document.getElementById('walk-drawer-backdrop'),savedList=document.getElementById('saved-list');
@@ -13,14 +13,14 @@
   function saved(){try{const parsed=JSON.parse(localStorage.getItem('craft-walk-list')||'[]');return Array.isArray(parsed)?[...new Set(parsed.map(String).filter(id=>craftById.has(id)))]:[];}catch{return[];}}
   function writeSaved(items){localStorage.setItem('craft-walk-list',JSON.stringify(items));}
   function storedRoute(){try{const parsed=JSON.parse(localStorage.getItem('craft-walk-route')||'[]');return Array.isArray(parsed)?parsed.map(String):[];}catch{return[];}}
-  function count(){const n=saved().length;document.getElementById('saved-count').textContent=n;document.getElementById('drawer-count').textContent=n;}
+  function count(){document.getElementById('saved-count').textContent=saved().length;}
   function openDrawer(){drawer.classList.remove('hidden');backdrop.classList.remove('hidden');drawer.setAttribute('aria-hidden','false');document.getElementById('show-list').setAttribute('aria-expanded','true');renderSaved();document.getElementById('close-drawer').focus();}
   function closeDrawer(){drawer.classList.add('hidden');backdrop.classList.add('hidden');drawer.setAttribute('aria-hidden','true');document.getElementById('show-list').setAttribute('aria-expanded','false');document.getElementById('show-list').focus();}
   function clearRoute(){routeLayer.clearLayers();document.getElementById('route-summary').classList.add('hidden');document.getElementById('google-route').classList.add('hidden');}
   function resetRoute(){clearRoute();localStorage.removeItem('craft-walk-route');}
   function renderSaved(){
-    const items=saved().map(id=>craftById.get(id)).filter(Boolean);count();
-    if(!items.length){savedList.innerHTML='<div class="empty-list"><span>✳</span><strong>清單還空空的</strong><p>點選地圖上的工藝標記，再按「加入走讀清單」，把想去的地方收藏起來。</p></div>';document.getElementById('clear-list').disabled=true;clearRoute();return;}
+    const allItems=saved().map(id=>craftById.get(id)).filter(Boolean),items=select.value==='全部'?allItems:allItems.filter(c=>c.city===select.value);count();document.getElementById('drawer-count').textContent=items.length;
+    if(!items.length){const filtered=allItems.length>0;savedList.innerHTML=filtered?`<div class="empty-list"><span>⌖</span><strong>${escapeHTML(select.value)}目前沒有已收藏據點</strong><p>調整上方縣市篩選，或先把這個縣市的據點加入清單。</p></div>`:'<div class="empty-list"><span>✳</span><strong>清單還空空的</strong><p>點選地圖上的工藝標記，再按「加入走讀清單」，把想去的地方收藏起來。</p></div>';document.getElementById('clear-list').disabled=!filtered;if(!filtered)clearRoute();return;}
     document.getElementById('clear-list').disabled=false;
     savedList.innerHTML=items.map(c=>`<article class="saved-stop"><button class="saved-stop-focus" type="button" data-focus="${escapeHTML(c.id)}"><b>${escapeHTML(c.name)}</b><span>${escapeHTML(c.city)}・${escapeHTML(c.area)}</span></button><button class="saved-stop-remove" type="button" data-remove="${escapeHTML(c.id)}" aria-label="從清單移除 ${escapeHTML(c.name)}">移除</button></article>`).join('');
   }
@@ -47,7 +47,7 @@
     const coords=route.map(c=>`${Number(c.lat)},${Number(c.lng)}`).join('/');const google=document.getElementById('google-route');google.href=`https://www.google.com/maps/dir/${coords}/?travelmode=walking`;google.classList.remove('hidden');document.getElementById('route-summary').classList.remove('hidden');
     if(!restore){openDrawer();map.fitBounds(L.latLngBounds(points),{padding:[50,50],maxZoom:12});}
   }
-  function focusCraft(id){const craft=craftById.get(String(id));if(!craft)return;if(select.value!=='全部'&&select.value!==craft.city){select.value=craft.city;draw();}const marker=markerById.get(String(id));closeDrawer();if(marker){map.flyTo(marker.getLatLng(),12,{duration:.8});marker.openPopup();}}
+  function focusCraft(id){const craft=craftById.get(String(id));if(!craft)return;if(select.value!=='全部'&&select.value!==craft.city){select.value=allowedCities.has(craft.city)?craft.city:'全部';localStorage.setItem('craft-map-city',select.value);draw();renderSaved();}const marker=markerById.get(String(id));closeDrawer();if(marker){map.flyTo(marker.getLatLng(),12,{duration:.8});marker.openPopup();}}
   document.getElementById('show-list').addEventListener('click',openDrawer);
   document.getElementById('close-drawer').addEventListener('click',closeDrawer);
   backdrop.addEventListener('click',closeDrawer);
@@ -57,7 +57,7 @@
   document.getElementById('clear-list').addEventListener('click',()=>{writeSaved([]);resetRoute();renderSaved();draw();});
   savedList.addEventListener('click',event=>{const remove=event.target.closest('[data-remove]'),focus=event.target.closest('[data-focus]');if(remove){writeSaved(saved().filter(id=>id!==remove.dataset.remove));resetRoute();renderSaved();draw();}else if(focus)focusCraft(focus.dataset.focus);});
   document.getElementById('route-stops').addEventListener('click',event=>{const button=event.target.closest('[data-focus]');if(button)focusCraft(button.dataset.focus);});
-  select.addEventListener('change',()=>{localStorage.setItem('craft-map-city',select.value);draw();});
+  select.addEventListener('change',()=>{localStorage.setItem('craft-map-city',select.value);draw();if(!drawer.classList.contains('hidden'))renderSaved();});
   window.addEventListener('storage',event=>{if(event.key==='craft-walk-list'){resetRoute();renderSaved();draw();}else if(event.key==='craft-walk-route'){clearRoute();planRoute({restore:true});}});
   draw();renderSaved();if(storedRoute().length>1)planRoute({restore:true});
 })();

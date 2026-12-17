@@ -11,8 +11,47 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 DB_PATH = DATA_DIR / "app.db"
 CRAFTS_PATH = DATA_DIR / "crafts.json"
+TAIWAN_CITY_ORDER = (
+    "基隆市", "臺北市", "新北市", "桃園市", "新竹縣", "新竹市", "苗栗縣",
+    "臺中市", "彰化縣", "南投縣", "雲林縣", "嘉義縣", "嘉義市", "臺南市",
+    "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣", "金門縣", "連江縣",
+)
+CITY_ALIASES = {
+    "基隆市": ("基隆市", "基隆"), "臺北市": ("臺北市", "台北市", "臺北", "台北"),
+    "新北市": ("新北市", "新北"), "桃園市": ("桃園市", "桃園"),
+    "新竹縣": ("新竹縣",), "新竹市": ("新竹市",), "苗栗縣": ("苗栗縣", "苗栗"),
+    "臺中市": ("臺中市", "台中市", "臺中", "台中"), "彰化縣": ("彰化縣", "彰化"),
+    "南投縣": ("南投縣", "南投"), "雲林縣": ("雲林縣", "雲林"),
+    "嘉義縣": ("嘉義縣",), "嘉義市": ("嘉義市",), "臺南市": ("臺南市", "台南市", "臺南", "台南"),
+    "高雄市": ("高雄市", "高雄"), "屏東縣": ("屏東縣", "屏東"),
+    "宜蘭縣": ("宜蘭縣", "宜蘭"), "花蓮縣": ("花蓮縣", "花蓮"),
+    "臺東縣": ("臺東縣", "台東縣", "臺東", "台東"), "澎湖縣": ("澎湖縣", "澎湖"),
+    "金門縣": ("金門縣", "金門"), "連江縣": ("連江縣", "連江"),
+}
 app = Flask(__name__)
 app.config["JSON_AS_ASCII"] = False
+
+
+def resolve_city(value):
+    text = str(value or "").strip()
+    for city in TAIWAN_CITY_ORDER:
+        if text in CITY_ALIASES[city]:
+            return city
+    matches = [city for city in TAIWAN_CITY_ORDER if any(alias in text for alias in CITY_ALIASES[city])]
+    return matches[0] if len(matches) == 1 else ""
+
+
+def normalize_craft_city(craft):
+    city = resolve_city(craft.get("city"))
+    if city:
+        return city
+    source = craft.get("sourceDetails") or {}
+    for value in (craft.get("address"), source.get("sourceRegion"), craft.get("area"),
+                  craft.get("name"), craft.get("story"), craft.get("heritage")):
+        city = resolve_city(value)
+        if city:
+            return city
+    return ""
 
 
 def get_catalog():
@@ -28,6 +67,8 @@ def get_catalog():
 
 def get_crafts(featured_only=False):
     crafts = get_catalog()["crafts"]
+    for craft in crafts:
+        craft["city"] = normalize_craft_city(craft)
     return [craft for craft in crafts if craft.get("featured")] if featured_only else crafts
 
 
@@ -101,7 +142,10 @@ def lab():
 
 @app.get("/map")
 def craft_map():
-    return render_template("map.html", crafts=get_crafts())
+    crafts = get_crafts()
+    cities_present = {craft["city"] for craft in crafts if craft.get("city")}
+    city_options = [city for city in TAIWAN_CITY_ORDER if city in cities_present]
+    return render_template("map.html", crafts=crafts, city_options=city_options)
 
 
 @app.get("/craft/<craft_id>")
