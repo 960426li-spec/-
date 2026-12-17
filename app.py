@@ -75,11 +75,22 @@ init_db()
 @app.get("/")
 def home():
     crafts = get_crafts()
+    categories = get_catalog().get("style_categories", [])
+    categories = [
+        {
+            "name": category["name"],
+            "count": sum(
+                category["name"] in craft.get("styleCategories", [])
+                for craft in crafts
+            ),
+        }
+        for category in categories
+    ]
     return render_template(
         "index.html",
         crafts=crafts,
-        featured_count=sum(1 for craft in crafts if craft.get("featured")),
-        style_categories=get_catalog().get("style_categories", []),
+        craft_count=len(crafts),
+        style_categories=categories,
     )
 
 
