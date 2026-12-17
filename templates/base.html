@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF8F5"><title>{% block title %}工藝散步｜台灣傳統工藝探索{% endblock %}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{paper:'#FAF8F5',clay:'#C46D5E',indigo:'#2B4C7E',bamboo:'#5B7B58'},fontFamily:{sans:['"Noto Sans TC"','sans-serif'],serif:['"Noto Serif TC"','serif']}}}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  {% block head %}{% endblock %}<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-paper text-stone-800 antialiased">
+  <header class="site-header"><nav class="nav-wrap"><a class="brand" href="/"><span class="brand-mark">工</span><span>工藝散步<small>CRAFT YOUR WEEKEND</small></span></a><button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">☰</button><div class="nav-links"><a href="/">風格探索</a><a href="/lab">技法實驗室</a><a href="/map">走讀地圖</a><a href="/map" class="nav-cta">開始規劃 <span>↗</span></a></div></nav></header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="footer"><a class="brand" href="/"><span class="brand-mark">工</span><span>工藝散步<small>CRAFT YOUR WEEKEND</small></span></a><p>把手作放進生活，把週末留給新的體驗。</p><span>TAIWAN · MADE BY HAND</span></footer>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>{% block scripts %}{% endblock %}
+</body></html>

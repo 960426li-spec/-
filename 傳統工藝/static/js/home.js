@@ -1,0 +1,1 @@
+document.querySelectorAll('.filter-chip').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter-chip').forEach(b=>b.classList.remove('active'));button.classList.add('active');const filter=button.dataset.filter;document.querySelectorAll('.craft-card').forEach(card=>{card.hidden=filter!=='全部'&&!card.dataset.tags.split('|').includes(filter);});}));
