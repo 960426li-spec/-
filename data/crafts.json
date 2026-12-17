@@ -30,7 +30,10 @@
       },
       "representativeWork": "當代自然意象金工首飾系列",
       "recommendedAudience": "喜歡獨一無二手作飾品、對細膩金屬敲打感興趣的年輕族群。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "lin-peiying",
@@ -62,7 +65,10 @@
       },
       "representativeWork": "石榴耳環（以及現代纏花飾品系列）",
       "recommendedAudience": "喜歡精緻手作耳環飾品、想體驗絲線纏花工藝的初學者與文創愛好者。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "chen-borong",
@@ -94,7 +100,10 @@
       },
       "representativeWork": "不求人",
       "recommendedAudience": "喜歡創意設計、想體驗木頭雕刻手感與趣味造型工藝的初學者與年輕人。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "liang-zhiwei",
@@ -126,7 +135,10 @@
       },
       "representativeWork": "等待",
       "recommendedAudience": "喜歡現代藝文展覽、偏愛內斂光澤質感與人文故事感作品的年輕族群。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "chang-xianping",
@@ -158,7 +170,10 @@
       },
       "representativeWork": "包容 2005",
       "recommendedAudience": "想見證台灣國寶級竹籐編工藝巔峰、欣賞立體編織結構美學的民眾與學生。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "lin-ruihua",
@@ -190,7 +205,10 @@
       },
       "representativeWork": "正氣",
       "recommendedAudience": "對古老蛇窯建築歷史、窯爐科學創新與天然礦石釉色感興趣的探索者與學生。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "gu-yuantao",
@@ -222,7 +240,10 @@
       },
       "representativeWork": "三峽傳統大菁藍染系列",
       "recommendedAudience": "喜歡手作布品、對三峽在地歷史文化與天然環保染料感興趣的親子與初學者。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "chen-jinglin",
@@ -254,7 +275,10 @@
       },
       "representativeWork": "大禾扇圓茶池",
       "recommendedAudience": "喜歡天然植物色彩、對台灣染料植物生態與茶席美學設計感興趣的訪客與學生。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "lin-wenyue",
@@ -286,7 +310,10 @@
       },
       "representativeWork": "白河蓮鄉天然染織系列",
       "recommendedAudience": "想走訪白河蓮鄉、體驗在地農產廢棄物轉化為天然染料的環保手作遊客。",
-      "featured": true
+      "featured": true,
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "bantaoyao",
@@ -307,7 +334,8 @@
       "experience": "交趾陶捏塑／剪黏 DIY",
       "heritage": "園區以交趾陶燒製與剪黏裝飾工藝為核心，呈現傳統廟宇工藝及其製作脈絡。",
       "featured": true,
-      "representativeWork": "交趾陶捏塑／剪黏 DIY"
+      "representativeWork": "交趾陶捏塑／剪黏 DIY",
+      "styleCategories": []
     },
     {
       "id": "qingting-yazhu",
@@ -329,7 +357,8 @@
       "experience": "琉璃珠燒製體驗",
       "heritage": "排灣族琉璃珠承載身分、家族與祝福意涵，工作室透過珠藝創作及體驗延續文化知識。",
       "featured": true,
-      "representativeWork": "琉璃珠燒製體驗"
+      "representativeWork": "琉璃珠燒製體驗",
+      "styleCategories": []
     },
     {
       "id": "tianxingyao",
@@ -350,7 +379,8 @@
       "experience": "手拉坯與陶藝體驗",
       "heritage": "添興窯延續地方陶藝與窯業歷史，透過陶藝村展示和體驗連結工藝製作與生活。",
       "featured": true,
-      "representativeWork": "手拉坯與陶藝體驗"
+      "representativeWork": "手拉坯與陶藝體驗",
+      "styleCategories": []
     },
     {
       "id": "craft-001",
@@ -383,7 +413,10 @@
         "recommendedAudience": "喜歡金屬光澤質感、精密機械造型或釉藥科學的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "craft-002",
@@ -416,7 +449,10 @@
         "recommendedAudience": "喜歡泡茶品茗、偏愛優雅水墨畫風與實用器皿的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-004",
@@ -449,7 +485,10 @@
         "recommendedAudience": "對傳統銀器茶道文化或硬派金屬鍛造工法感興趣的人。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-005",
@@ -482,7 +521,10 @@
         "recommendedAudience": "喜歡現代簡約設計、想了解金屬表面處理與複合媒材工藝的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-006",
@@ -515,7 +557,10 @@
         "recommendedAudience": "想深入認識台灣國寶級製陶歷史、欣賞精緻古典彩繪工藝的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-007",
@@ -548,7 +593,10 @@
         "recommendedAudience": "喜歡自然質樸風格、想了解火焰與木灰化學變化的陶藝愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-008",
@@ -581,7 +629,10 @@
         "recommendedAudience": "喜歡探索茶具設計巧思、想認識鶯歌製陶家族傳承故事的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-010",
@@ -614,7 +665,10 @@
         "recommendedAudience": "喜歡台灣古厝建築美學、對寫實立體雕塑與地方記憶文化有共鳴的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-011",
@@ -647,7 +701,10 @@
         "recommendedAudience": "喜歡華麗晶瑩質感、對釉藥化學變化與現代陶瓷設計感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "craft-012",
@@ -680,7 +737,10 @@
         "recommendedAudience": "喜歡當代藝術展覽、對極簡白瓷美學與立體空間造型有興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-013",
@@ -713,7 +773,10 @@
         "recommendedAudience": "喜歡現代手感生活器皿、想了解當代陶藝多元創作面貌的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-014",
@@ -746,7 +809,10 @@
         "recommendedAudience": "喜歡三芝北海岸藝術聚落氛圍、對金屬鍛造工藝感興趣的人。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-015",
@@ -779,7 +845,10 @@
         "recommendedAudience": "喜歡自然石材紋理、對傳統雕刻刀法與台灣鄉土題材有興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-016",
@@ -812,7 +881,10 @@
         "recommendedAudience": "喜歡皮革手作質感、想認識立體皮塑與皮雕雕刻技法的創作者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "craft-017",
@@ -845,7 +917,10 @@
         "recommendedAudience": "對台灣傳統廟宇建築藝術、民俗典故與色彩美學有興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-018",
@@ -878,7 +953,10 @@
         "recommendedAudience": "喜歡奇趣微縮世界、想親眼見證極限職人專注力的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "craft-019",
@@ -911,7 +989,10 @@
         "recommendedAudience": "對台灣傳統表演藝術、廟會文化與聲音工藝有濃厚興趣的訪客與親子。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-020",
@@ -944,7 +1025,10 @@
         "recommendedAudience": "喜歡茶文化、偏愛簡約內斂茶器與生活美學的品茗愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-021",
@@ -977,7 +1061,10 @@
         "recommendedAudience": "喜歡天然植物纖維、想認識台灣傳統竹編結構智慧與環保工藝的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-023",
@@ -1010,7 +1097,10 @@
         "recommendedAudience": "對台灣宗教造像藝術、傳統木雕細膩刀法與佛像美學有興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-024",
@@ -1043,7 +1133,10 @@
         "recommendedAudience": "喜歡歷史故事、對傳統人物雕刻神韻與剛勁木雕技法感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-025",
@@ -1077,7 +1170,10 @@
         "recommendedAudience": "喜歡晶瑩光影質感、對玻璃高溫成形與色彩融合感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-026",
@@ -1110,7 +1206,10 @@
         "recommendedAudience": "喜歡天然石材質感、對立體雕刻與石材肌理對比有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-027",
@@ -1143,7 +1242,10 @@
         "recommendedAudience": "想走訪鶯歌陶瓷重鎮、認識傳統製陶工法與現代陶藝創作的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-028",
@@ -1176,7 +1278,10 @@
         "recommendedAudience": "對台灣傳統建築木雕、鑿花工藝美學與現代雕塑線條感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-029",
@@ -1210,7 +1315,10 @@
         "recommendedAudience": "想走訪新竹玻璃重鎮、欣賞高溫熱塑玻璃工藝與動物造型的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-030",
@@ -1244,7 +1352,10 @@
         "recommendedAudience": "喜歡精緻模型工藝、對玻璃高難度接合與透明光影美學感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-031",
@@ -1278,7 +1389,10 @@
         "recommendedAudience": "對新竹玻璃產業發展史、傳統吹製與熱塑技法感興趣的民眾與團體。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-032",
@@ -1312,7 +1426,10 @@
         "recommendedAudience": "喜歡琉璃溫潤厚實質感、對宗教造像藝術與窯爐玻璃感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-033",
@@ -1345,7 +1462,10 @@
         "recommendedAudience": "喜歡自然系生活器皿、想體驗無拘束手捏陶樂趣的初學者與文青族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-034",
@@ -1378,7 +1498,10 @@
         "recommendedAudience": "偏愛極簡現代風格、對建築感幾何線條與當代陶藝設計有興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-035",
@@ -1411,7 +1534,10 @@
         "recommendedAudience": "喜歡自然植物元素、對台灣在地生態意象與創意陶器感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-036",
@@ -1444,7 +1570,10 @@
         "recommendedAudience": "喜歡手感器皿、想認識台灣現代生活陶藝與製陶技法的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-037",
@@ -1477,7 +1606,10 @@
         "recommendedAudience": "喜歡歷史古物質感、對古代磚瓦紋飾與仿古陶藝美學有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-038",
@@ -1510,7 +1642,10 @@
         "recommendedAudience": "喜歡文人書畫意境、想認識精緻竹雕刀法與天然竹材歲月變化的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-039",
@@ -1543,7 +1678,10 @@
         "recommendedAudience": "想見證台灣獨創天然漆藝技法、對溫潤光澤與抽象立體雕塑感興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-040",
@@ -1576,7 +1714,10 @@
         "recommendedAudience": "想走訪苗栗三義木雕聚落、欣賞客家文化意象與生動人物木雕的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-041",
@@ -1609,7 +1750,10 @@
         "recommendedAudience": "喜歡自然植物花卉、對細膩木雕工藝與花道器皿感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-042",
@@ -1642,7 +1786,10 @@
         "recommendedAudience": "喜歡苗栗陶藝文化、偏愛質樸溫潤柴燒茶器與古樸風格的品茗愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-043",
@@ -1675,7 +1822,10 @@
         "recommendedAudience": "對金屬鏨刻技法、銅雕工藝與台灣在地人文主題感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-045",
@@ -1708,7 +1858,10 @@
         "recommendedAudience": "想深入認識苗栗三義木雕傳承、欣賞原木雕刻工藝的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-046",
@@ -1741,7 +1894,10 @@
         "recommendedAudience": "想走訪苗栗三義木雕重鎮、欣賞原木自然紋理與寫實雕塑技法的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-047",
@@ -1774,7 +1930,10 @@
         "recommendedAudience": "喜歡台灣鄉土文化、對生動寫實木雕細節與農村意象有共鳴的民眾與親子。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-048",
@@ -1807,7 +1966,10 @@
         "recommendedAudience": "喜歡現代雕塑設計、對極簡造型與原木量感美學感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-049",
@@ -1840,7 +2002,10 @@
         "recommendedAudience": "喜歡富有人文故事感、想深入體會三義木雕人物神韻刻劃的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-050",
@@ -1873,7 +2038,10 @@
         "recommendedAudience": "喜歡東方花鳥水墨意境、想認識天然竹材特性與精細竹刻工藝的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-051",
@@ -1906,7 +2074,10 @@
         "recommendedAudience": "對原木天然肌理感興趣、喜歡創意現代木雕作品的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-052",
@@ -1939,7 +2110,10 @@
         "recommendedAudience": "偏愛自然花卉主題、想欣賞精細鏤空木雕技法的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-053",
@@ -1972,7 +2146,10 @@
         "recommendedAudience": "對海洋生態保育有興趣、喜歡生動大型立體木雕的親子與學生族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-054",
@@ -2005,7 +2182,10 @@
         "recommendedAudience": "想認識臺中漆器歷史文化、欣賞細膩光澤與多層次漆藝工法的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-055",
@@ -2038,7 +2218,10 @@
         "recommendedAudience": "對台灣原住民族文化、賽夏族傳統圖騰意涵與手工織布感興趣的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-056",
@@ -2071,7 +2254,10 @@
         "recommendedAudience": "想深入認識泰雅族織布文化、天然植物纖維處理與原民工藝傳承的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-058",
@@ -2104,7 +2290,10 @@
         "recommendedAudience": "想認識台灣現代陶藝發展史、欣賞大器生活陶與人文意境作品的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-059",
@@ -2137,7 +2326,10 @@
         "recommendedAudience": "喜歡當代陶藝創作、對陶土造型實驗與藝術表現感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-060",
@@ -2170,7 +2362,10 @@
         "recommendedAudience": "偏愛自然田園風格、喜歡手感紋理茶器與花器的品茗與花藝愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-061",
@@ -2203,7 +2398,10 @@
         "recommendedAudience": "喜歡富有哲思與文化象徵意義的現代雕塑、對當代陶藝有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-062",
@@ -2236,7 +2434,10 @@
         "recommendedAudience": "喜歡禪風美學、茶道文化與極簡內斂器皿的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-063",
@@ -2269,7 +2470,10 @@
         "recommendedAudience": "想走訪臺中陶藝工作室、認識現代陶藝創作與生活器皿設計的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-064",
@@ -2302,7 +2506,10 @@
         "recommendedAudience": "對台灣原住民族傳統兵器文化、手工鍛鐵淬火技術與刀鞘工藝感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-065",
@@ -2335,7 +2542,10 @@
         "recommendedAudience": "想走訪南投竹山／草屯竹藝聚落、欣賞輕盈流線竹編造型美學的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-066",
@@ -2368,7 +2578,10 @@
         "recommendedAudience": "喜歡傳統吉祥文化意象、對天然竹材雕刻與溫潤器物感興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-067",
@@ -2401,7 +2614,10 @@
         "recommendedAudience": "對天然生漆工藝科學、華麗色彩層次與台灣漆器產業歷史感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-069",
@@ -2434,7 +2650,10 @@
         "recommendedAudience": "想走訪南投陶藝聚落、欣賞現代陶塑與沉穩禪意風格器物的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-070",
@@ -2467,7 +2686,10 @@
         "recommendedAudience": "喜歡生動人物與寫實雕塑、想認識台灣現代陶塑技法與在地故事的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-071",
@@ -2500,7 +2722,10 @@
         "recommendedAudience": "想走訪彰化鹿港古鎮、深入認識國寶級傳統寺廟木雕與佛像造像美學的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-072",
@@ -2533,7 +2758,10 @@
         "recommendedAudience": "喜歡鹿港歷史文化、對傳統文人木雕藝術與百年師承故事有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-073",
@@ -2566,7 +2794,10 @@
         "recommendedAudience": "喜歡台灣農村生態意象、欣賞細膩木雕刀法與溫馨鄉土故事的訪客與親子。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-074",
@@ -2599,7 +2830,10 @@
         "recommendedAudience": "想深入認識台灣傳統宗教造像藝術、鹿港百年佛店文化與漆線安金工法的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-075",
@@ -2632,7 +2866,10 @@
         "recommendedAudience": "對鹿港木雕世代傳承故事、傳統刀法與現代雕塑融合感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-076",
@@ -2665,7 +2902,10 @@
         "recommendedAudience": "喜歡鹿港民俗文化、對吉祥瑞獸雕刻與趣味主題木藝有興趣的遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-077",
@@ -2698,7 +2938,10 @@
         "recommendedAudience": "喜歡傳統民俗祝福文化、想欣賞鹿港在地木雕工藝的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-078",
@@ -2731,7 +2974,10 @@
         "recommendedAudience": "想見證國寶級錫藝大師風采、認識鹿港「打錫街」歷史與民俗陣頭藝術的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-079",
@@ -2764,7 +3010,10 @@
         "recommendedAudience": "喜歡現代金屬工藝設計、對茶道錫器或二代職人創新轉型故事感興趣的年輕族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-080",
@@ -2797,7 +3046,10 @@
         "recommendedAudience": "喜歡富有人情味與生活故事感的金屬雕塑、想深入了解鹿港錫藝家族傳承的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-081",
@@ -2830,7 +3082,10 @@
         "recommendedAudience": "對台灣傳統婚嫁習俗、細膩絲線手工藝與花卉美學感興趣的初學者與文創愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "craft-082",
@@ -2863,7 +3118,10 @@
         "recommendedAudience": "喜歡書法文房雅趣、想認識彰化二水濁水溪螺溪石文化與傳統石雕的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-083",
@@ -2896,7 +3154,10 @@
         "recommendedAudience": "對台灣傳統粧佛古法、極致精細的漆線盤繞工藝與宗教美學感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-084",
@@ -2929,7 +3190,10 @@
         "recommendedAudience": "想走訪南投草屯工藝聚落、欣賞具深厚人文底蘊與現代雕塑感陶藝的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-085",
@@ -2962,7 +3226,10 @@
         "recommendedAudience": "想體驗集集老窯場文化、了解製陶工藝演變與親子手拉坯體驗的遊客與家庭。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-086",
@@ -2995,7 +3262,10 @@
         "recommendedAudience": "喜歡現代雕塑造型、對陶土量感美學與哲思主題感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-087",
@@ -3028,7 +3298,10 @@
         "recommendedAudience": "喜歡台灣懷舊生活故事、對寫實人物捏塑與趣味場景陶藝有共鳴的親子與民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-088",
@@ -3061,7 +3334,10 @@
         "recommendedAudience": "喜歡南投茶文化、對創意造型茶壺與手感生活器皿感興趣的品茗愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-089",
@@ -3094,7 +3370,10 @@
         "recommendedAudience": "喜歡當代藝術展覽、對空間造型雕塑與現代陶藝美學有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-090",
@@ -3127,7 +3406,10 @@
         "recommendedAudience": "想走訪南投工藝聚落、欣賞原木自然肌理與傳統木雕技法的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-092",
@@ -3160,7 +3442,10 @@
         "recommendedAudience": "想走訪南投竹山竹藝聚落、欣賞細膩竹編結構與禪意造型美學的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-093",
@@ -3193,7 +3478,10 @@
         "recommendedAudience": "喜歡現代空間裝置、對天然竹材結構力學與創意竹藝設計有興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-094",
@@ -3226,7 +3514,10 @@
         "recommendedAudience": "喜歡細膩織紋美學、想認識當代竹編藝術表現與色彩染竹工法的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-095",
@@ -3259,7 +3550,10 @@
         "recommendedAudience": "對傳統竹山竹編產業、天然環保生活器皿與職人手工技藝感興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-096",
@@ -3292,7 +3586,10 @@
         "recommendedAudience": "想見證國寶級籃胎漆器絕技、認識竹編與漆藝跨界融合歷史的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-097",
@@ -3326,7 +3623,10 @@
         "recommendedAudience": "喜歡夢幻光影藝術、對玻璃色彩拼接與台灣在地文化題材結合感興趣的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-098",
@@ -3359,7 +3659,10 @@
         "recommendedAudience": "想深入學習台灣天然漆藝文化、欣賞精緻螺鈿蒔繪與生活漆器的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-099",
@@ -3392,7 +3695,10 @@
         "recommendedAudience": "喜歡天然竹材溫潤手感、對傳統竹雕工藝與南投竹文化感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-100",
@@ -3425,7 +3731,10 @@
         "recommendedAudience": "喜歡現代抽象設計、對天然漆藝光澤層次與造型美學感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-101",
@@ -3458,7 +3767,10 @@
         "recommendedAudience": "喜歡天然石材紋理、對台灣鄉土石雕與自然意象作品有興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-102",
@@ -3491,7 +3803,10 @@
         "recommendedAudience": "喜歡歷史文學典故、想走訪竹山認識傳統竹雕工藝的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-103",
@@ -3524,7 +3839,10 @@
         "recommendedAudience": "喜歡日常泡茶品茗、偏愛簡約手感生活器皿的茶藝愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-104",
@@ -3557,7 +3875,10 @@
         "recommendedAudience": "喜歡台灣布袋戲文化、對傳統戲曲人物造型與民俗雕刻感興趣的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-105",
@@ -3590,7 +3911,10 @@
         "recommendedAudience": "對台灣媽祖信仰文化、廟宇交趾陶藝術與生動人物雕塑有興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-106",
@@ -3623,7 +3947,10 @@
         "recommendedAudience": "想走訪雲林北港文化聚落、認識傳統宗教粧佛古法與民間信仰歷史的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-108",
@@ -3656,7 +3983,10 @@
         "recommendedAudience": "喜歡布作拼布手作、對色彩拼接美學與生活織品創作感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "craft-109",
@@ -3689,7 +4019,10 @@
         "recommendedAudience": "想走訪嘉義交趾陶發源地、認識傳統寺廟裝飾與寶石釉彩科學的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-110",
@@ -3722,7 +4055,10 @@
         "recommendedAudience": "對台灣民間信仰神祇故事、交趾陶精細甲冑捏塑有興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-111",
@@ -3755,7 +4091,10 @@
         "recommendedAudience": "想見證國寶級交趾陶大師風采、走訪嘉義新港工藝聚落的訪客與研究者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-112",
@@ -3788,7 +4127,10 @@
         "recommendedAudience": "喜歡細膩故事場景雕塑、對台灣傳統廟宇交趾陶題材感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-113",
@@ -3821,7 +4163,10 @@
         "recommendedAudience": "非常適合親子家庭、學生團體體驗剪黏馬賽克拼貼與認識新港工藝文化。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-114",
@@ -3854,7 +4199,10 @@
         "recommendedAudience": "對嘉義新一代交趾陶職人創作、傳統工藝轉型感興趣的年輕族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-115",
@@ -3887,7 +4235,10 @@
         "recommendedAudience": "喜歡阿里山茶文化、偏愛自然落灰柴燒茶器與茶倉收藏的品茗愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-116",
@@ -3920,7 +4271,10 @@
         "recommendedAudience": "想見證國寶級剪黏大師絕技、對環保素材再造與廟宇屋頂藝術感興趣的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-117",
@@ -3953,7 +4307,10 @@
         "recommendedAudience": "喜歡古典書房美學、對府城精緻木雕與生活木器感興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-119",
@@ -3986,7 +4343,10 @@
         "recommendedAudience": "喜歡溫潤手感陶器、偏愛圓融典雅生活器皿與花器的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-120",
@@ -4019,7 +4379,10 @@
         "recommendedAudience": "想走訪臺南府城老街工藝聚落、欣賞國寶級大師融合傳統與現代雕塑的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-121",
@@ -4052,7 +4415,10 @@
         "recommendedAudience": "對臺南府城廟宇文化、傳統宗教造像美學與精細木雕刀法有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-122",
@@ -4085,7 +4451,10 @@
         "recommendedAudience": "喜歡傳統吉祥花鳥圖騰、想欣賞精細鏤空木雕技法的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-123",
@@ -4118,7 +4487,10 @@
         "recommendedAudience": "對臺南打銀街歷史、傳統金銀細工技法與金屬器物設計感興趣的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-124",
@@ -4151,7 +4523,10 @@
         "recommendedAudience": "喜歡東方山水畫意境、對精細竹雕工藝感興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-125",
@@ -4184,7 +4559,10 @@
         "recommendedAudience": "喜歡夫妻職人共創故事、偏愛溫潤釉彩茶器與花器的品茗與生活美學愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-126",
@@ -4217,7 +4595,10 @@
         "recommendedAudience": "喜歡當代大型陶塑、對台灣土地人文意象與藝術美學有興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-127",
@@ -4250,7 +4631,10 @@
         "recommendedAudience": "喜歡現代雕塑造型、對金屬鍛敲工藝與當代設計美學感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-128",
@@ -4283,7 +4667,10 @@
         "recommendedAudience": "喜歡花卉彩繪器皿、對柔和生活陶藝與手繪質感有興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-129",
@@ -4316,7 +4703,10 @@
         "recommendedAudience": "喜歡研究茶具結構巧思、對創意茶壺與製陶技術感興趣的品茗愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-130",
@@ -4349,7 +4739,10 @@
         "recommendedAudience": "偏愛自然植物主題、想認識高雄在地現代陶藝創作的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-131",
@@ -4382,7 +4775,10 @@
         "recommendedAudience": "喜歡傳統民俗吉祥文化、對立體瑞獸捏塑與窯燒釉色有興趣的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-132",
@@ -4415,7 +4811,10 @@
         "recommendedAudience": "對精密金屬加工、當代茶道具設計與工藝職人技術感興趣的族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-133",
@@ -4448,7 +4847,10 @@
         "recommendedAudience": "喜歡台灣傳統廟會陣頭文化、對生動人物群像木雕有共鳴的訪客與親子。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-134",
@@ -4481,7 +4883,10 @@
         "recommendedAudience": "喜歡原木質感、想欣賞傳統木雕工藝與木紋自然美學的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-135",
@@ -4514,7 +4919,10 @@
         "recommendedAudience": "對台灣海洋歷史、古船建築結構與精密木作模型工藝感興趣的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "設計巧思、科學原理與獵奇微縮"
+      ]
     },
     {
       "id": "craft-136",
@@ -4547,7 +4955,10 @@
         "recommendedAudience": "喜歡溫暖療癒題材、對動物生態木雕與細膩手工質感有興趣的親子與遊客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-137",
@@ -4580,7 +4991,10 @@
         "recommendedAudience": "喜歡天然植物染、對居家燈飾設計與環保生活美學感興趣的文創愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "環保永續與天然植物纖維"
+      ]
     },
     {
       "id": "craft-138",
@@ -4613,7 +5027,10 @@
         "recommendedAudience": "想深入認識屏東排灣族文化、傳統圖騰象徵意義與原住民木雕藝術的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-139",
@@ -4647,7 +5064,10 @@
         "recommendedAudience": "想走訪屏東三地門原鄉、親手體驗燒製排灣族祈福琉璃珠的遊客與年輕族群。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "craft-140",
@@ -4680,7 +5100,10 @@
         "recommendedAudience": "喜歡蒐集手感茶杯、偏愛簡約溫潤生活陶器的茶文化愛好者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "質感生活器皿與茶道美學"
+      ]
     },
     {
       "id": "craft-141",
@@ -4713,7 +5136,10 @@
         "recommendedAudience": "想走訪宜蘭工藝聚落、欣賞寫實精雕細節與台灣懷舊生活美學的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-142",
@@ -4746,7 +5172,10 @@
         "recommendedAudience": "想走訪宜蘭礁溪欣賞精雕藝術館藏、對極致細膩雕刻工法感興趣的民眾與親子。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-143",
@@ -4779,7 +5208,10 @@
         "recommendedAudience": "對宜蘭傳統打鐵製鑼歷史、聲音工藝科學與表演藝術樂器感興趣的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "民俗信仰、廟宇藝術與傳統表演"
+      ]
     },
     {
       "id": "craft-144",
@@ -4812,7 +5244,10 @@
         "recommendedAudience": "喜歡建築空間造型、對台灣家園文化記憶與現代陶塑感興趣的探索者。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "文青看展與當代藝術美學"
+      ]
     },
     {
       "id": "craft-145",
@@ -4845,7 +5280,10 @@
         "recommendedAudience": "想見證國寶級纏花大師技藝、認識台灣傳統婚嫁文化與絲線美學的民眾與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "日常穿搭與風格飾品／皮件"
+      ]
     },
     {
       "id": "craft-146",
@@ -4878,7 +5316,10 @@
         "recommendedAudience": "想走訪花蓮認識阿美族木雕藝術、欣賞原住民族文化故事與粗獷木雕美學的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-147",
@@ -4911,7 +5352,10 @@
         "recommendedAudience": "喜歡台灣高山百岳文化、想走訪花蓮石雕重鎮欣賞石材藝術的民眾。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "自然生態、鄉土記憶與文人書房"
+      ]
     },
     {
       "id": "craft-148",
@@ -4944,7 +5388,10 @@
         "recommendedAudience": "對台灣原住民族神話傳說、東海岸漂流木再生藝術感興趣的遊客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-149",
@@ -4977,7 +5424,10 @@
         "recommendedAudience": "喜歡真實人物故事感、想深入感受原鄉部落人文溫度與寫實木雕的訪客。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-150",
@@ -5010,7 +5460,10 @@
         "recommendedAudience": "想走訪臺東太麻里認識排灣族傳統服飾刺繡、欣賞國寶級針線美學的民眾與設計系學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     },
     {
       "id": "craft-151",
@@ -5043,7 +5496,10 @@
         "recommendedAudience": "對東台灣原民天然纖維織布、環保植物素材應用與傳統織藝感興趣的訪客與學生。",
         "bookingNote": "採預約制參觀／體驗（建議出發前至臺灣工藝之家官網或致電確認）。",
         "locationApproximate": true
-      }
+      },
+      "styleCategories": [
+        "原住民族文化與山林圖騰"
+      ]
     }
   ],
   "intangible_assets": [
@@ -5858,5 +6314,39 @@
       "Sheet3": "No clear header; cell contents appear fragmented or garbled, so not imported as records.",
       "Sheet4": "No clear header; cell contents appear fragmented or garbled, so not imported as records."
     }
-  }
+  },
+  "style_categories": [
+    {
+      "name": "日常穿搭與風格飾品／皮件",
+      "count": 7
+    },
+    {
+      "name": "質感生活器皿與茶道美學",
+      "count": 28
+    },
+    {
+      "name": "設計巧思、科學原理與獵奇微縮",
+      "count": 6
+    },
+    {
+      "name": "環保永續與天然植物纖維",
+      "count": 10
+    },
+    {
+      "name": "文青看展與當代藝術美學",
+      "count": 28
+    },
+    {
+      "name": "原住民族文化與山林圖騰",
+      "count": 9
+    },
+    {
+      "name": "民俗信仰、廟宇藝術與傳統表演",
+      "count": 27
+    },
+    {
+      "name": "自然生態、鄉土記憶與文人書房",
+      "count": 36
+    }
+  ]
 }

@@ -74,7 +74,13 @@ init_db()
 
 @app.get("/")
 def home():
-    return render_template("index.html", crafts=get_crafts(featured_only=True))
+    crafts = get_crafts()
+    return render_template(
+        "index.html",
+        crafts=crafts,
+        featured_count=sum(1 for craft in crafts if craft.get("featured")),
+        style_categories=get_catalog().get("style_categories", []),
+    )
 
 
 @app.get("/lab")
@@ -101,11 +107,14 @@ def list_crafts():
     crafts = get_crafts()
     city = request.args.get("city", "").strip()
     tag = request.args.get("tag", "").strip()
+    style = request.args.get("style", "").strip()
     query = request.args.get("q", "").strip().casefold()
     if city:
         crafts = [craft for craft in crafts if craft.get("city") == city]
     if tag:
         crafts = [craft for craft in crafts if tag in craft.get("tags", [])]
+    if style:
+        crafts = [craft for craft in crafts if style in craft.get("styleCategories", [])]
     if query:
         crafts = [craft for craft in crafts if query in " ".join((
             craft.get("name", ""), craft.get("maker", ""), craft.get("craft", ""),
