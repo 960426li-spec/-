@@ -15,12 +15,27 @@ app = Flask(__name__)
 app.config["JSON_AS_ASCII"] = False
 
 
-def get_crafts(featured_only=False):
+def get_catalog():
     with CRAFTS_PATH.open(encoding="utf-8") as f:
-        crafts = json.load(f)
-    if not isinstance(crafts, list):
-        raise ValueError("data/crafts.json must contain a list of craft records")
+        catalog = json.load(f)
+    # Accept the original list format for compatibility with older data files.
+    if isinstance(catalog, list):
+        catalog = {"crafts": catalog, "intangible_assets": []}
+    if not isinstance(catalog, dict) or not isinstance(catalog.get("crafts"), list):
+        raise ValueError("data/crafts.json must contain a crafts list")
+    return catalog
+
+
+def get_crafts(featured_only=False):
+    crafts = get_catalog()["crafts"]
     return [craft for craft in crafts if craft.get("featured")] if featured_only else crafts
+
+
+def get_intangible_assets():
+    assets = get_catalog().get("intangible_assets", [])
+    if not isinstance(assets, list):
+        raise ValueError("data/crafts.json intangible_assets must be a list")
+    return assets
 
 
 def get_db():
@@ -98,6 +113,25 @@ def list_crafts():
             craft.get("area", ""), craft.get("city", ""),
         )).casefold()]
     return jsonify(count=len(crafts), crafts=crafts)
+
+
+@app.get("/api/assets")
+def list_intangible_assets():
+    """Return intangible craft assets imported from the supplemental workbook."""
+    assets = get_intangible_assets()
+    category = request.args.get("category", "").strip()
+    query = request.args.get("q", "").strip().casefold()
+    if category:
+        assets = [asset for asset in assets if category in (
+            asset.get("craftType", ""), asset.get("assetClass", "")
+        )]
+    if query:
+        assets = [asset for asset in assets if query in " ".join((
+            asset.get("name", ""), asset.get("alternateName", ""),
+            asset.get("craftType", ""), asset.get("assetClass", ""),
+            asset.get("mentionedPlace", ""),
+        )).casefold()]
+    return jsonify(count=len(assets), assets=assets)
 
 
 @app.post("/api/booking")
